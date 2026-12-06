@@ -1,0 +1,7 @@
+dataset/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+testVoice.wav
