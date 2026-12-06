@@ -11,6 +11,7 @@ __pycache__/
 
 # Datasets and personal recordings
 dataset/
+data/
 *.wav
 
 # System files
